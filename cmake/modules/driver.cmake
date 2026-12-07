@@ -35,9 +35,9 @@ else()
 	# FALCOSECURITY_LIBS_VERSION. In case you want to test against another driver version (or
 	# branch, or commit) just pass the variable - ie., `cmake -DDRIVER_VERSION=dev ..`
 	if(NOT DRIVER_VERSION)
-		set(DRIVER_VERSION "aeb87935dcdd6b3bffb50302269353f2468f612c")
+		set(DRIVER_VERSION "ec44513c11ab12d496e00e67467b584ce8ff70cb")
 		set(DRIVER_CHECKSUM
-			"SHA256=fc2f18ed2f9e4bdcb93f32eee326a813a3614af50b82d30a7ccf96ac2a7cfbf0"
+			"SHA256=f8d2f1a7942e37fa3395e7a929d20121461ed5f5d0efaadecfcdb83d132379e7"
 		)
 	endif()
 
